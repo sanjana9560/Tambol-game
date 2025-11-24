@@ -1,0 +1,55 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    height: 100vh;
+    width: 100vw;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#min-box{
+    height: 80vh;
+    width: 80vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;
+    gap: 2px;
+    list-style: none;
+}
+.list{
+    border: 1px solid black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+
+}
+
+.player-container{
+    display: flex;
+    justify-content: space-around;
+    height: 40vh;
+    width: 100vw;
+}
+#player1 , #player2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    margin-top: 15px;
+}
+.numList{
+    border: 1px solid black;
+    height: 5vh;
+    width:5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
